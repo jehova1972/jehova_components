@@ -1,26 +1,42 @@
-@import "tailwindcss";
+@import "tailwindcss/preflight";
+@tailwind utilities;
 
+/* 🎨 Paleta neumórfica dark con acentos fluorescentes */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --background-dark: #121212;
+  --shadow-dark: #0a0a0a;
+  --shadow-light: #1e1e1e;
+  --accent-blue: #00f0ff;
+  --accent-pink: #ff00d4;
+  --accent-green: #00ff88;
+  --accent-purple: #a020f0;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background-dark: #0a0a0a;
+    --shadow-dark: #000000;
+    --shadow-light: #1a1a1a;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--background-dark);
+  color: var(--accent-blue);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.neumo {
+  background: var(--background-dark);
+  border-radius: 12px;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.neumo:hover {
+  box-shadow: inset 6px 6px 12px var(--shadow-dark),
+              inset -6px -6px 12px var(--shadow-light);
+  color: var(--accent-pink);
+  text-shadow: 0 0 8px var(--accent-pink);
 }
