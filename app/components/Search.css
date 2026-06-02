@@ -1,0 +1,26 @@
+/* app/components/search.css */
+
+/* Contenedor del buscador */
+.search-wrapper {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Input del buscador */
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  background-color: var(--background-dark);
+  color: var(--accent-blue);
+}
+
+/* Ícono dentro del input (si lo usas en el futuro) */
+.input-icon {
+  margin-right: 0.5rem;
+  color: var(--accent-blue);
+}

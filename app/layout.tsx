@@ -1,39 +1,29 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import Topbar from "./components/Topbar"; // 👈 Importamos el Topbar
+// app/layout.tsx
+import './globals.css';
+import Topbar from './components/Topbar';
+import SocialIcons from './components/SocialIcons';
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-export const metadata: Metadata = {
-  title: "Rata Audaz",
-  description: "Blog con estilo neumórfico",
-};
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="es"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
-        {/* Barra superior neumórfica */}
-        <Topbar />
+    <html lang="es">
+      <head>
+        <title>Rata Audaz</title>
+        <meta charSet="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      </head>
+      <body className="min-h-screen flex flex-col bg-dark text-accent-blue">
+        {/* Header global */}
+        <header className="p-4 neumo">
+          <Topbar />
+        </header>
 
-        {/* Contenido principal */}
-        <main className="flex-1">{children}</main>
+        {/* Contenido dinámico */}
+        <main className="flex-grow">{children}</main>
+
+        {/* Footer global */}
+        <footer className="flex justify-center p-4 neumo">
+          <SocialIcons />
+        </footer>
       </body>
     </html>
   );

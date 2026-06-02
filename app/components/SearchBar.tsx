@@ -1,4 +1,7 @@
-import "./search.css";
+// app/components/SearchBar.tsx
+
+import React from 'react';
+import './Search.css';
 
 export default function SearchBar() {
   return (
@@ -6,7 +9,8 @@ export default function SearchBar() {
       <input
         type="text"
         placeholder="Buscar..."
-        className="search-input neumo"
+        className="search-input neumo text-accent-blue"
+        autoComplete="off"
       />
     </div>
   );

@@ -1,4 +1,4 @@
-import "./social.css";
+import "./SocialIcons.css";
 
 export default function SocialIcons() {
   return (

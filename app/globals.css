@@ -1,3 +1,4 @@
+/* app/globals.css */
 @import "tailwindcss/preflight";
 @tailwind utilities;
 
@@ -20,14 +21,39 @@
   }
 }
 
+/* Estilos globales */
 body {
-  background: var(--background-dark);
+  background-color: var(--background-dark);
   color: var(--accent-blue);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
+/* 🎨 Utilidades globales para colores */
+.bg-dark {
+  background-color: var(--background-dark);
+}
+
+.text-accent-blue {
+  color: var(--accent-blue);
+}
+
+.text-accent-pink {
+  color: var(--accent-pink);
+}
+
+.text-accent-green {
+  color: var(--accent-green);
+}
+
+.text-accent-purple {
+  color: var(--accent-purple);
+}
+
+/* 🌌 Estilo neumórfico */
 .neumo {
-  background: var(--background-dark);
+  background-color: var(--background-dark);
   border-radius: 12px;
   box-shadow: 6px 6px 12px var(--shadow-dark),
               -6px -6px 12px var(--shadow-light);
@@ -40,3 +66,13 @@ body {
   color: var(--accent-pink);
   text-shadow: 0 0 8px var(--accent-pink);
 }
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  gap: 1.5rem; /* equivalente a gap-6 */
+  padding: 2rem; /* equivalente a p-8 */
+}
+
